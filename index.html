@@ -78,7 +78,7 @@
   .hand { font-family: Caveat, "Segoe Print", cursive; font-weight: 700; color: var(--gold); line-height: 1.15; }
   h1, h2 { font-family: Marcellus, Georgia, serif; font-weight: 400; letter-spacing: .005em; }
 
-  /* Faixa da Black Friday (aparece só entre 24/11 e 30/11) */
+  /* Faixa de datas: Black Friday (até 30/11) e Natal (01/12 a 24/12) */
   .bf {
     display: block; margin: 10px 0 0; padding: 9px 14px 10px; border-radius: 14px;
     background: #17130F; color: #F6EFE4; text-decoration: none; text-align: center;
@@ -129,6 +129,8 @@
   .btn:active { transform: translateY(2px); }
   .btn svg { width: 25px; height: 25px; flex: none; }
   .note { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; font-size: 23px; }
+  .hint { margin: 12px 0 0; padding: 9px 12px; border-radius: 12px; background: var(--sage-soft); color: var(--ink); font-size: 15px; line-height: 1.4; text-align: center; }
+  .hint b { color: var(--sage); }
   .note svg { width: 34px; height: 24px; color: var(--gold); flex: none; transform: translateY(-4px); }
 
   /* Polaroids */
@@ -317,6 +319,7 @@
         <svg viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M37 24C26 25 13 20 8 6"/><path d="M3 11 8 5l6 4"/></svg>
         é grátis, e só eu posto lá
       </p>
+      <p class="hint">📲 Vai abrir o WhatsApp: é só tocar em <b>Entrar no grupo</b> ✅</p>
     </div>
 
     <div class="album">
@@ -379,7 +382,7 @@
         <h2>Combinados do grupo</h2>
         <ul>
           <li>Só eu mando mensagem, então não tem bagunça nem corrente.</li>
-          <li>Ofertas em 3 horários do dia, só as que valem a pena.</li>
+          <li>Ofertas em 2 pacotes por dia, de manhã e à noite, só as que valem a pena.</li>
           <li>Pode silenciar e olhar quando quiser.</li>
           <li>Não gostou? É só sair, sem ressentimento 😉</li>
         </ul>
@@ -389,6 +392,7 @@
     <section aria-labelledby="t-faq">
       <h2 id="t-faq">Dúvidas</h2>
       <details><summary>É grátis mesmo?</summary><p>É, sim. Você só paga se quiser comprar algum produto, e a compra é feita direto no Mercado Livre, com a garantia e a entrega deles.</p></details>
+      <details><summary>Vou receber muita mensagem?</summary><p>Não! São 2 pacotes de ofertas por dia, um de manhã e outro à noite. E você pode silenciar o grupo e olhar só quando quiser.</p></details>
       <details><summary>E como você ganha com isso?</summary><p>Eu participo do programa de afiliados do Mercado Livre. Quando você compra por um link meu, eu recebo uma pequena comissão e isso ajuda a terminar a casa 🏡. Pra você o preço é o mesmo.</p></details>
       <details><summary>Os outros membros veem meu número?</summary><p>Ninguém consegue te mandar mensagem pelo grupo, porque só eu posto. Mas, como em qualquer grupo de WhatsApp, os participantes conseguem ver a lista de membros.</p></details>
     </section>
@@ -398,6 +402,7 @@
         <svg aria-hidden="true"><use href="#wa"/></svg>
         Entrar no grupo agora
       </a>
+      <p class="hint">📲 No WhatsApp, toque em <b>Entrar no grupo</b> para confirmar ✅</p>
       <div class="links">
         <a class="link-card js-instagram" href="#" target="_blank" rel="noopener" data-cta="final-instagram">
           <span class="link-ic ig" aria-hidden="true"><svg><use href="#ig"/></svg></span>
@@ -464,15 +469,28 @@
     });
   });
 
-  // Faixa da Black Friday: muda sozinha conforme a data (horário de Brasília) e some depois de 30/11.
+  // Faixa de datas: muda sozinha conforme a data (horário de Brasília).
+  // Até 30/11: Black Friday. De 01/12 a 24/12: Natal. Depois some.
   (function () {
     const bf = document.getElementById("bf");
     const inicio = new Date("2026-11-27T00:00:00-03:00");
     const fim = new Date("2026-12-01T00:00:00-03:00");
+    const fimNatal = new Date("2026-12-25T00:00:00-03:00");
     const doisDigitos = n => String(n).padStart(2, "0");
     function atualizar() {
       const agora = new Date();
-      if (agora >= fim) { bf.hidden = true; document.body.classList.remove("tem-bf"); return; }
+      if (agora >= fimNatal) { bf.hidden = true; document.body.classList.remove("tem-bf"); return; }
+      if (agora >= fim) {
+        bf.hidden = false;
+        document.body.classList.add("tem-bf");
+        bf.dataset.cta = "faixa-natal";
+        bf.setAttribute("aria-label", "Ofertas de Natal no grupo do WhatsApp");
+        document.getElementById("bf-kicker").textContent = "🎄 Natal no grupo";
+        document.getElementById("bf-title").textContent = "Presentes e decoração até R$\u00a0100";
+        document.getElementById("bf-text").textContent = "Achadinhos de Natal todo dia, de manhã e à noite.";
+        document.getElementById("bf-clock").hidden = true;
+        return;
+      }
       bf.hidden = false;
       document.body.classList.add("tem-bf");
       if (agora >= inicio) {
