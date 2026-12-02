@@ -1,6 +1,6 @@
 ---
 name: cupons-do-dia
-description: Como encontrar, avaliar e divulgar cupons de desconto do Mercado Livre no grupo da Casa em Conta, com no máximo 10 cupons por pacote e validação do dono quando houver mais. Use na rodada da manhã, na conferência da tarde ou quando o dono pedir cupons.
+description: Como encontrar, avaliar e divulgar cupons de desconto do Mercado Livre no grupo da Casa em Conta, com no máximo 10 cupons por pacote e validação do dono quando houver mais. Use na rodada da manhã, na rodada da tarde ou quando o dono pedir cupons.
 ---
 
 # Cupons do dia
@@ -52,7 +52,7 @@ https://meli.la/xxxxxxx
 
 2. ...
 
-_Confira as regras na página antes de pagar. Cupons vistos às 6h, podem acabar._
+_Confira as regras na página antes de pagar. Cupons vistos às HHh, podem acabar._
 _Link de afiliado: posso ganhar uma comissão, sem custo extra para você._
 ```
 

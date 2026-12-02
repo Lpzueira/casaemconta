@@ -26,9 +26,9 @@ O passo a passo completo está na skill `rotina-do-grupo`. Resumo:
 | Horário | Quem faz | O quê |
 |---|---|---|
 | 06h | Você | Liga o PC (o Chrome abre com a conta do ML logada) |
-| 06:15 | Claude (tarefa agendada no app do PC) | Cupons + achadinhos + links de afiliado + textos dos 2 pacotes. Manda aviso no celular |
+| 06:15 (ou assim que o app do Claude abrir) | Claude (tarefa agendada no app do PC) | Cupons + achadinhos + links de afiliado + textos do pacote da manhã. Manda aviso no celular |
 | 09h | Você | Posta o pacote da manhã (copiar e colar, uns 2 minutos) |
-| 17:15 | Claude (se o PC estiver ligado) | Reconfere preços e links da noite e procura cupom novo |
+| 17:15 | Claude (o PC fica ligado à tarde) | Busca nova de cupons + achadinhos + textos do pacote da noite |
 | 19h30 | Você | Posta o pacote da noite |
 
 Segunda e quarta o pacote das 9h tem enquete (skill `enquete-da-semana`). Na terça e na quinta, mande o print do resultado.
@@ -38,7 +38,11 @@ Segunda e quarta o pacote das 9h tem enquete (skill `enquete-da-semana`). Na ter
 - **PC:** em Configurações de energia, coloque "suspender" e "hibernar" em **Nunca** enquanto estiver na tomada (a tela pode apagar). Se o PC dormir, a rodada não roda.
 - **Chrome:** deixe a conta do ML logada e marque "continuar conectado". Se o ML pedir login de novo, a rodada para e avisa você. **Quem digita senha e código é sempre você.**
 - **App do Claude no PC:** fica aberto, com a extensão do Claude no Chrome conectada e os dois repositórios disponíveis.
-- **Se a rodada falhar** (PC desligado, ML pedindo login): às 08h chega um aviso no celular. Abra o Claude no PC e peça *"prepara os posts de hoje"*.
+- **Se a rodada falhar** (PC desligado, ML pedindo login): às 08h (manhã) ou às 18h (noite) chega um aviso no celular. Abra o Claude no PC e peça *"prepara o pacote da manhã"* (ou *da noite*).
+
+### Pendente depois da validação
+
+- Quando a rotina rodar sozinha sem erro, revisar de novo a **descrição do grupo** e a **mensagem fixada** com os horários definitivos.
 
 ### Postar
 

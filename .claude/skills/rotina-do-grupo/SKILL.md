@@ -12,14 +12,16 @@ Objetivo: o dono só copia e cola. A equipe procura, confere, explica e escreve;
 | Quando | O que acontece |
 |---|---|
 | **06h** | O dono liga o PC. O Chrome abre com a conta do ML logada. |
-| **06:15** (tarefa agendada no app do Claude no PC) | **Rodada da manhã:** cupons do dia + achadinhos dos 2 pacotes + textos. Salva o lote e manda aviso no celular. |
+| **06:15** (tarefa agendada no app do Claude no PC) | **Rodada da manhã:** cupons do dia + achadinhos + textos do **pacote da manhã**. Salva o lote e manda aviso no celular. Se o PC ligou depois das 06:15, roda assim que o app do Claude abrir. |
 | **09h** | O dono posta o **pacote da manhã**. |
-| **17:15** (tarefa agendada, se o PC estiver ligado) | **Conferência da tarde:** reconfere preço, estoque e link dos achadinhos da noite e procura cupom novo forte. Troca o que mudou e avisa. |
+| **17:15** (tarefa agendada; à tarde o PC fica sempre ligado) | **Rodada da tarde:** busca de cupons **do zero** (frescos para a noite) + achadinhos + textos do **pacote da noite**. Salva no mesmo lote e avisa. |
 | **19h30** | O dono posta o **pacote da noite**. |
 
 Segunda e quarta, o pacote da manhã leva a **enquete** (skill `enquete-da-semana`).
 
-Se o PC não ligar ou a rodada falhar: às 08h uma checagem na nuvem procura o lote do dia no repositório privado e, se não achar, manda aviso "a rodada da manhã não rodou: abre o Claude no PC e pede *prepara os posts de hoje*".
+Cada pacote é montado poucas horas antes de ir para o grupo, para os cupons e preços chegarem frescos (decisão do dono em 02/12/2026).
+
+Se uma rodada falhar: às 08h e às 18h uma checagem na nuvem procura o pacote no lote do dia (repositório privado) e, se não achar, manda aviso "a rodada não rodou: abre o Claude no PC e pede *prepara o pacote da manhã* (ou *da noite*)".
 
 ## O que cada pacote leva (nesta ordem, uma mensagem por bloco)
 
@@ -33,16 +35,16 @@ Se o PC não ligar ou a rodada falhar: às 08h uma checagem na nuvem procura o l
 **Pacote da noite (19h30)**
 1. **Boa noite** (curto, puxando o tema).
 2. **Achadinhos:** 2 a 3 posts (pode ser o "diário da obra" da skill `post-de-oferta`).
-3. **Cupom novo** só se apareceu um forte depois da manhã.
+3. **Cupons da noite** (skill `cupons-do-dia`, busca nova à tarde). Cupom que já foi de manhã só volta se ainda vale e é forte, com "ainda dá tempo".
 4. **Despedida** ("amanhã às 9h tem mais").
 
 Máximo de ~7 mensagens por pacote. Grupo que recebe mensagem demais vai para o silencioso e não compra.
 
-## Passo a passo da rodada da manhã
+## Passo a passo de cada rodada (manhã e tarde)
 
 1. **Tema do dia:** tema vencedor da última enquete (arquivo `posts/enquetes.md` no repositório privado), dentro do período do `calendario-de-ofertas`. Sem enquete válida, use só o calendário.
 2. **Cupons:** agente `cacador-de-cupons` (skill `cupons-do-dia`).
-3. **Achadinhos:** agente `curador-de-ofertas`, 6 a 7 produtos do tema para os 2 pacotes, com mistura de faixas de preço (até R$ 30, R$ 50 e R$ 100).
+3. **Achadinhos:** agente `curador-de-ofertas`, 3 a 4 produtos do tema (pacote da manhã) ou 2 a 3 (pacote da noite), sem repetir os da manhã, com mistura de faixas de preço (até R$ 30, R$ 50 e R$ 100).
 4. **Links de afiliado:** para cada produto e cupom, gerar o link pela **barra de afiliados do ML** no Chrome logado (botão de compartilhar/gerar link). Copiar o link exatamente como o ML gerou. Se a barra não aparecer, avisar o dono e usar a vitrine `https://meli.la/2BbXAdh` só naquele item.
 5. **Textos:** agente `redator-de-posts` (skill `post-de-oferta`), com a linha **"Por que escolhi"** em cada achadinho.
 6. **Revisão:** agente `guardiao` (preço conferido, link do ML, nada de desconto falso, nada de "comenta").
@@ -53,7 +55,7 @@ Máximo de ~7 mensagens por pacote. Grupo que recebe mensagem demais vai para o 
 
 ```
 # Lote de DD/MM (tema: ___)
-Rodada: 06:15 • conferência: 17:15 (ok / trocados: ___)
+Rodada da manhã: 06:15 • rodada da tarde: 17:15
 
 ## Pacote da manhã (9h)
 ### 1. Bom dia
@@ -76,4 +78,4 @@ Cada mensagem fica dentro de um bloco de código, para copiar com um toque.
 - Nada de clicar em "enviar" no WhatsApp, nem usar extensão ou serviço de disparo.
 - Nunca peça nem guarde senha, código de verificação ou QR code (ML ou WhatsApp). Quem faz login é o dono.
 - Dados do dia a dia (lotes, enquetes, resultados) vão para o repositório **privado**, nunca para este.
-- Aviso no celular só no fim da rodada, na conferência (se algo mudou) e na falha. Nada de aviso a cada passo.
+- Aviso no celular só no fim de cada rodada (manhã e tarde) e na falha. Nada de aviso a cada passo.

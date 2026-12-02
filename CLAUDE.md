@@ -52,7 +52,7 @@ Agentes em `.claude/agents/`; use o especialista certo para cada tarefa:
 
 Skills em `.claude/skills/`: `trafego-pago`, `rotina-do-grupo`, `cupons-do-dia`, `enquete-da-semana`, `post-de-oferta`, `calendario-de-ofertas` (**prioridade atual: Natal 2026**), `atendimento-faq` e `relatorio-semanal`.
 
-- **Rotina do grupo (decidida em 02/12/2026):** 2 pacotes por dia, **9h** (bom dia, cupons, achadinhos, despedida) e **19h30** (boa noite, achadinhos, despedida). Enquete **segunda e quarta** no pacote das 9h. A rodada automática roda **no PC do dono às 06:15** (conferência às 17:15), porque o ML bloqueia a nuvem. Detalhes na skill `rotina-do-grupo`.
+- **Rotina do grupo (decidida em 02/12/2026):** 2 pacotes por dia, **9h** (bom dia, cupons, achadinhos, despedida) e **19h30** (boa noite, achadinhos, despedida). Enquete **segunda e quarta** no pacote das 9h. Rodadas automáticas **no PC do dono**: 06:15 monta o pacote da manhã e 17:15 monta o da noite com busca nova de cupons (o ML bloqueia a nuvem; cupons precisam estar frescos). Detalhes na skill `rotina-do-grupo`.
 
 - **Postagem no grupo é manual:** a API oficial de grupos do WhatsApp aceita no máximo 8 participantes, e ferramentas não oficiais podem banir o número que administra o grupo. A equipe prepara os posts; o dono copia e cola (rotina em `divulgacao/rotina-no-pc.md`).
 - **Mercado Livre na nuvem:** as páginas de produto e a vitrine respondem 403 a partir da nuvem. Na nuvem, trabalhe só com links e prints que o dono mandar; a pesquisa de produtos funciona no PC do dono, com o navegador.
@@ -75,7 +75,7 @@ Skills em `.claude/skills/`: `trafego-pago`, `rotina-do-grupo`, `cupons-do-dia`,
 - 07:33: checagem matinal.
 - ~11h, ~15h e ~20h (rodam às 10:56, 14:56 e 19:56): checagem rápida. A das 20h também pede membros e seguidores.
 - ~21h (roda às 20:56): relatório do dia com parecer bom/ok/ruim.
-- Rotina do grupo (no PC do dono): 06:15 rodada da manhã, 17:15 conferência; 08h checagem na nuvem que avisa se o lote do dia não apareceu.
+- Rotina do grupo (no PC do dono): 06:15 rodada da manhã, 17:15 rodada da tarde; 08h e 18h checagens na nuvem que avisam se o pacote não apareceu.
 - Notificação push só nessas checagens, em lembretes agendados ou em algo urgente. Nunca a cada tarefa pedida durante o dia.
 - O que cada checagem verifica e o formato do relatório: skill `trafego-pago`.
 - Os IDs das checagens estão no repositório privado.
