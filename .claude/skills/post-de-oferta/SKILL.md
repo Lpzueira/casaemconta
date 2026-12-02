@@ -18,7 +18,8 @@ description: Formato, tom e regras dos posts de oferta da Casa em Conta para o g
 3. **Link exatamente como o ML gerou**, um por produto, na última linha do bloco do produto (o WhatsApp mostra a prévia do primeiro link).
 4. Urgência só verdadeira (cupom com validade, último dia de entrega para o Natal).
 5. Nada de "comenta", "marque um amigo" ou pedidos de interação: o grupo é só da administradora.
-6. Aviso de afiliado: já está na descrição do grupo e na mensagem fixada. Em listas e posts de data especial, termine com a linha curta: _Link de afiliado: posso ganhar uma comissão, sem custo extra para você._
+6. **Por que escolhi:** todo achadinho tem 1 a 2 frases com o motivo real da escolha (o problema que resolve, o que diferencia dos parecidos, para quem é). É o que faz o grupo confiar e comprar. Nada genérico como "muito bom" ou "super útil".
+7. Aviso de afiliado: já está na descrição do grupo e na mensagem fixada. Em listas e posts de data especial, termine com a linha curta: _Link de afiliado: posso ganhar uma comissão, sem custo extra para você._
 
 ## Formatação do WhatsApp
 
@@ -33,7 +34,7 @@ description: Formato, tom e regras dos posts de oferta da Casa em Conta para o g
 ```
 🎄 *Jogo americano de Natal (4 peças)*
 
-Estou de olho nesse para a mesa da ceia: tecido grosso, lava na máquina e não amassa.
+*Por que escolhi:* tecido grosso que não escorrega da mesa, lava na máquina e não precisa passar. Os mais baratos que vi eram de plástico fino.
 
 ~R$ 89,90~ por *R$ 59,90*
 ⭐ 4,8 (mais de 2 mil avaliações) • chega amanhã (Full)
@@ -85,6 +86,38 @@ Hoje fui escolher os puxadores da cozinha e acabei achando esse organizador de g
 *Organizador de talheres de bambu* R$ 42,90
 https://meli.la/xxxxxxx
 ```
+
+### 5. Bom dia (abre o pacote das 9h)
+
+```
+☀️ *Bom dia, gente!*
+
+Hoje o tema é *mesa posta para a ceia* (vocês escolheram na enquete 🍽️).
+Separei os cupons do dia e 4 achadinhos que conferi um por um.
+```
+
+### 6. Boa noite (abre o pacote das 19h30)
+
+```
+🌙 *Boa noite!*
+
+Passei a tarde olhando enfeites e separei 3 achadinhos que chegam antes do Natal.
+```
+
+### 7. Despedida
+
+Manhã:
+```
+Por hoje de manhã é isso 💛 Às 19h30 tem mais achadinho por aqui.
+```
+
+Noite:
+```
+Boa noite e até amanhã às 9h! 🏡
+_Se algum preço mudou, é o Mercado Livre atualizando: eu posto o que vi na hora._
+```
+
+Varie as frases de um dia para o outro (abertura e despedida repetidas viram ruído). Contar um pedaço da obra ou da semana ajuda.
 
 ## Versões para outros canais
 

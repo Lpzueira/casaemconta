@@ -16,12 +16,33 @@ O repositório não "segura" uma conexão com o WhatsApp: ele guarda as instruç
 
 1. Use o Claude Code no PC com os repositórios `Lpzueira/casaemconta` e `Lpzueira/casaemconta-privado`.
 2. Para escolher produtos, o Claude precisa ver o Mercado Livre: no PC isso funciona com o navegador (Claude no Chrome) e a sua conta do ML logada. Na nuvem, o ML bloqueia as páginas de produto.
-3. Peça, por exemplo: **"prepara o lote de posts de amanhã, tema do calendário"**. O `curador-de-ofertas` escolhe os produtos, você gera (ou confere) o link de afiliado na barra do ML, e o `redator-de-posts` entrega os 3 posts prontos.
+3. A rotina das 06:15 faz tudo sozinha (seção 3). Fora dela, peça, por exemplo: **"prepara os posts de hoje"**. O `cacador-de-cupons` e o `curador-de-ofertas` escolhem, o Claude gera os links pela barra de afiliados do ML e o `redator-de-posts` entrega os pacotes prontos.
 4. Os lotes ficam guardados no repositório privado, em `posts/AAAA-MM-DD.md`.
 
-## 3. Postar
+## 3. Rotina automática (2 pacotes por dia)
 
-Nos 3 horários, copie o post do lote e cole no grupo pelo WhatsApp do PC. Leva uns 30 segundos por post.
+O passo a passo completo está na skill `rotina-do-grupo`. Resumo:
+
+| Horário | Quem faz | O quê |
+|---|---|---|
+| 06h | Você | Liga o PC (o Chrome abre com a conta do ML logada) |
+| 06:15 | Claude (tarefa agendada no app do PC) | Cupons + achadinhos + links de afiliado + textos dos 2 pacotes. Manda aviso no celular |
+| 09h | Você | Posta o pacote da manhã (copiar e colar, uns 2 minutos) |
+| 17:15 | Claude (se o PC estiver ligado) | Reconfere preços e links da noite e procura cupom novo |
+| 19h30 | Você | Posta o pacote da noite |
+
+Segunda e quarta o pacote das 9h tem enquete (skill `enquete-da-semana`). Na terça e na quinta, mande o print do resultado.
+
+### Para a rotina funcionar sozinha
+
+- **PC:** em Configurações de energia, coloque "suspender" e "hibernar" em **Nunca** enquanto estiver na tomada (a tela pode apagar). Se o PC dormir, a rodada não roda.
+- **Chrome:** deixe a conta do ML logada e marque "continuar conectado". Se o ML pedir login de novo, a rodada para e avisa você. **Quem digita senha e código é sempre você.**
+- **App do Claude no PC:** fica aberto, com a extensão do Claude no Chrome conectada e os dois repositórios disponíveis.
+- **Se a rodada falhar** (PC desligado, ML pedindo login): às 08h chega um aviso no celular. Abra o Claude no PC e peça *"prepara os posts de hoje"*.
+
+### Postar
+
+Abra o lote do dia (`posts/AAAA-MM-DD.md` no repositório privado), copie cada bloco na ordem e cole no grupo pelo WhatsApp do PC.
 
 ## O que não fazer
 

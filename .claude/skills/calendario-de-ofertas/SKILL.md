@@ -7,17 +7,16 @@ description: Calendário de temas e horários dos posts do grupo da Casa em Cont
 
 **Prioridade agora: Natal 2026** (25/12 é sexta-feira). A Black Friday vai até 30/11; a partir de 01/12 o foco é Natal.
 
-## Rotina do dia: 3 horários
+## Rotina do dia: 2 pacotes (9h e 19h30)
 
-Horários sugeridos (confirmar com o dono e manter fixos, porque o grupo promete "3 horários do dia"):
+Horários fixos, decididos pelo dono em 02/12/2026. A página e o grupo prometem "2 pacotes por dia, de manhã e à noite". O passo a passo completo está na skill `rotina-do-grupo`.
 
-| Horário | Tipo de post (skill `post-de-oferta`) |
+| Horário | O que vai no pacote (skill `post-de-oferta`) |
 |---|---|
-| **9h** | Oferta do dia: 1 produto forte do tema da semana |
-| **12h30** | Lista temática: 3 a 5 produtos (faixa de preço ou cômodo) |
-| **20h** | Achadinho da noite: "diário da obra" + 1 produto, ou cupom |
+| **9h** | Bom dia + cupons do dia (skill `cupons-do-dia`) + 3 a 4 achadinhos do tema + despedida. Segunda e quarta: enquete (skill `enquete-da-semana`) |
+| **19h30** | Boa noite + 2 a 3 achadinhos (pode ser "diário da obra") + cupom novo, se houver + despedida |
 
-Um lote = 3 posts por dia. Prepare de 2 a 3 dias de uma vez para o dono só copiar e colar.
+O tema do dia é o vencedor da última enquete, dentro do período da tabela abaixo.
 
 ## Natal 2026
 
