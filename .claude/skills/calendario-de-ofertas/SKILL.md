@@ -40,4 +40,4 @@ Um lote = 3 posts por dia. Prepare de 2 a 3 dias de uma vez para o dono só copi
 
 ## Mensagens fixadas por período
 
-- **Desde 02/12:** o grupo não usa mais mensagem fixada; as boas-vindas ficam na descrição do grupo (`divulgacao/grupo-boas-vindas.md`).
+- **De 02/12 a 25/12:** mensagem fixada de boas-vindas com o especial de Natal e os 2 pacotes por dia, em `divulgacao/grupo-boas-vindas.md` (fixar por 30 dias).

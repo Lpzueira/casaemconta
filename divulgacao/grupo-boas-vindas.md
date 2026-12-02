@@ -1,36 +1,49 @@
-# Grupo do WhatsApp: boas-vindas na descrição
+# Grupo do WhatsApp: boas-vindas e descrição
 
-Desde 02/12/2026 o grupo **não usa mais mensagem fixada**. Tudo o que a pessoa nova precisa saber fica na **descrição do grupo**, que o WhatsApp mostra para quem entra e que fica sempre no mesmo lugar (Dados do grupo → Descrição). Assim o grupo tem uma mensagem a menos e nada some no meio das ofertas.
+## Mensagem fixada de boas-vindas (de 02/12 a 25/12)
 
-## Descrição do grupo (colar inteira; vale de 02/12 a 25/12)
+Mande esta mensagem no grupo e fixe por 30 dias. É a primeira coisa que quem chega vê.
 
 ```
-🏡 Bem-vindo(a) ao Casa em Conta! 💛
+🏡 *Bem-vindo(a) ao Casa em Conta!* 💛
 
-Estou construindo minha casa do zero e mobiliando tudo com achadinhos do Mercado Livre. O que vale a pena, eu compartilho aqui com você.
+Que bom ter você aqui! Estou construindo minha casa do zero e mobiliando tudo com *achadinhos do Mercado Livre*. O que vale a pena, eu compartilho aqui com você.
 
-🎄 Em dezembro: presentes até R$ 30, R$ 50 e R$ 100, decoração e tudo para a ceia. Perto do dia 24, só produtos que chegam a tempo.
+🎄 *Especial de Natal até o dia 24:*
+🎁 Presentes até R$ 30, R$ 50 e R$ 100 (ótimo pro amigo secreto)
+✨ Decoração e tudo para a mesa da ceia
+🚚 Perto do Natal, só produtos que chegam a tempo
 
-✅ Como funciona
+✅ *Como funciona o grupo:*
 • Só eu posto: sem bagunça e sem corrente
-• 2 pacotes de ofertas por dia: um de manhã e outro à noite
+• *2 pacotes de ofertas por dia:* um de manhã ☀️ e outro à noite 🌙
 • Muita mensagem? Silencie o grupo e olhe quando quiser 😉
 • A compra é direto no Mercado Livre, com a garantia e a entrega deles
 • Os preços mudam rápido: confira no link antes de comprar
 
-📸 Obra e vídeos no Instagram: https://www.instagram.com/casa.emconta01/
-🛍️ Minha vitrine: https://meli.la/2BbXAdh
+📸 Obra e vídeos no Instagram:
+https://www.instagram.com/casa.emconta01/
 
-Participo do Programa de Afiliados do Mercado Livre: quando você compra por um link meu, recebo uma pequena comissão, sem custo a mais para você. Isso me ajuda a terminar a casa 🏡
+🛍️ Minha vitrine com todos os achadinhos:
+https://meli.la/2BbXAdh
+
+_Participo do Programa de Afiliados do Mercado Livre: quando você compra por um link meu, recebo uma pequena comissão, sem custo a mais para você. Isso me ajuda a terminar a casa_ 🏡
 ```
 
-## Como trocar (no celular ou no PC)
+### Como trocar a mensagem fixada
 
-1. Abra o grupo e toque no **nome do grupo** (em cima).
-2. Toque em **Descrição** (ou "Adicionar descrição"), apague o texto antigo, cole o novo e salve.
-3. Volte ao grupo, toque e segure a **mensagem fixada** e escolha **Desafixar**. Se quiser, apague a mensagem antiga.
-4. Confira em **Configurações do grupo** que só administradores podem **editar os dados do grupo**, para ninguém mudar a descrição.
+1. Toque e segure a mensagem fixada antiga e escolha **Desafixar** (se quiser, apague ela).
+2. Cole a mensagem nova no grupo e envie.
+3. Toque e segure a mensagem nova, escolha **Fixar** e selecione **30 dias**.
+
+## Descrição do grupo (curta, para combinar com a mensagem fixada)
+
+```
+🏡 Achadinhos do Mercado Livre para a sua casa: cozinha, decoração, organização e presentes de Natal.
+✅ Só o Casa em Conta posta • 2 pacotes de ofertas por dia (manhã e noite) • pode silenciar à vontade.
+Participo do Programa de Afiliados do Mercado Livre.
+```
 
 ## Depois de 25/12
 
-Troque só a linha do Natal (🎄) pelo tema de janeiro, por exemplo: `🎆 Em janeiro: organização, volta às aulas e liquidações de começo de ano.`
+Troque o bloco do Natal (🎄) pelo tema de janeiro, por exemplo: `🎆 *Em janeiro:* organização da casa, volta às aulas e liquidações de começo de ano.` Fixe de novo por 30 dias.
