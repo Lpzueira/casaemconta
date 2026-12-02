@@ -23,7 +23,7 @@ Os textos prontos para configurar no app (saudação, ausência e respostas ráp
 | Vocês vendem o produto? | Não. Eu só indico achadinhos; a compra é feita direto no Mercado Livre, com a garantia e a entrega deles. |
 | O preço mudou / o desconto acabou | Os preços são do Mercado Livre e mudam rápido, às vezes em minutos. Eu posto o preço que vi na hora. |
 | Meu pedido não chegou / veio com defeito | Isso é resolvido direto no Mercado Livre: em "Minhas compras", abra a compra e toque em "Preciso de ajuda". |
-| Tem cupom? | Quando aparece cupom bom, eu mando no grupo. Fica de olho nos 3 horários do dia. |
+| Tem cupom? | Quando aparece cupom bom, eu mando no grupo. Fica de olho nos 2 pacotes do dia, de manhã e à noite. |
 | Pode procurar um produto para mim? | Quando dá, sim! Me conta o que você procura e a faixa de preço. (Passe para o dono.) |
 | Quero sair do grupo / parar de receber | É só sair do grupo nas informações do grupo. Se preferir, silencie e olhe quando quiser. |
 | É golpe? | Não pedimos dados nem pagamento. Todos os links levam ao site oficial do Mercado Livre, e o perfil está no Instagram @casa.emconta01. |

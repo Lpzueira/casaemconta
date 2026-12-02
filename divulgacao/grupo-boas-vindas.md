@@ -1,75 +1,36 @@
-# Grupo do WhatsApp: boas-vindas e descrição
+# Grupo do WhatsApp: boas-vindas na descrição
 
-## Mensagem fixada (fixar por 30 dias e renovar)
+Desde 02/12/2026 o grupo **não usa mais mensagem fixada**. Tudo o que a pessoa nova precisa saber fica na **descrição do grupo**, que o WhatsApp mostra para quem entra e que fica sempre no mesmo lugar (Dados do grupo → Descrição). Assim o grupo tem uma mensagem a menos e nada some no meio das ofertas.
 
-```
-🏡 *Seja bem-vindo(a) ao Casa em Conta!*
-
-Oi! Que bom ter você aqui 💛
-
-Estou construindo minha casa do zero e mobiliando tudo com *achadinhos do Mercado Livre*. Em vez de guardar só para mim, compartilho tudo aqui com vocês.
-
-*O que você vai encontrar no grupo:*
-🏷️ Ofertas de casa, cozinha, decoração e organização
-🎟️ Cupons e promoções relâmpago
-🎄 Achadinhos de Natal e datas especiais
-
-*Combinados do grupo:*
-✅ Só eu envio mensagens, então não tem bagunça nem corrente
-✅ Ofertas selecionadas em 3 horários do dia, só as que valem a pena
-✅ Pode silenciar o grupo e olhar quando quiser
-✅ A compra é feita direto no Mercado Livre, com a garantia e a entrega deles
-
-🖤 *Semana Black Friday:* vou mandar achadinhos todos os dias até 30/11. Fica de olho!
-
-📸 Acompanhe a obra e os vídeos no Instagram:
-https://www.instagram.com/casa.emconta01/
-
-🛍️ Minha vitrine com todos os achadinhos:
-https://meli.la/2BbXAdh
-
-_Participo do Programa de Afiliados do Mercado Livre: quando você compra por um link meu, recebo uma pequena comissão, sem nenhum custo a mais para você. Isso me ajuda a terminar a casa 🏡_
-```
-
-A linha da Black Friday vale até 30/11. Em 01/12, edite a mensagem sem ela e fixe de novo.
-
-## Descrição do grupo
+## Descrição do grupo (colar inteira; vale de 02/12 a 25/12)
 
 ```
-🏡 Achadinhos do Mercado Livre para a sua casa: cozinha, decoração, organização e cupons.
-✅ Só o Casa em Conta posta • ofertas em 3 horários do dia • pode silenciar à vontade.
-Participo do Programa de Afiliados do Mercado Livre.
+🏡 Bem-vindo(a) ao Casa em Conta! 💛
+
+Estou construindo minha casa do zero e mobiliando tudo com achadinhos do Mercado Livre. O que vale a pena, eu compartilho aqui com você.
+
+🎄 Em dezembro: presentes até R$ 30, R$ 50 e R$ 100, decoração e tudo para a ceia. Perto do dia 24, só produtos que chegam a tempo.
+
+✅ Como funciona
+• Só eu posto: sem bagunça e sem corrente
+• 2 pacotes de ofertas por dia: um de manhã e outro à noite
+• Muita mensagem? Silencie o grupo e olhe quando quiser 😉
+• A compra é direto no Mercado Livre, com a garantia e a entrega deles
+• Os preços mudam rápido: confira no link antes de comprar
+
+📸 Obra e vídeos no Instagram: https://www.instagram.com/casa.emconta01/
+🛍️ Minha vitrine: https://meli.la/2BbXAdh
+
+Participo do Programa de Afiliados do Mercado Livre: quando você compra por um link meu, recebo uma pequena comissão, sem custo a mais para você. Isso me ajuda a terminar a casa 🏡
 ```
 
-## Mensagem fixada de Natal (de 01/12 a 25/12)
+## Como trocar (no celular ou no PC)
 
-Em 01/12, troque a mensagem fixada por esta e fixe de novo por 30 dias.
+1. Abra o grupo e toque no **nome do grupo** (em cima).
+2. Toque em **Descrição** (ou "Adicionar descrição"), apague o texto antigo, cole o novo e salve.
+3. Volte ao grupo, toque e segure a **mensagem fixada** e escolha **Desafixar**. Se quiser, apague a mensagem antiga.
+4. Confira em **Configurações do grupo** que só administradores podem **editar os dados do grupo**, para ninguém mudar a descrição.
 
-```
-🏡 *Seja bem-vindo(a) ao Casa em Conta!*
+## Depois de 25/12
 
-Oi! Que bom ter você aqui 💛
-
-Estou construindo minha casa do zero e mobiliando tudo com *achadinhos do Mercado Livre*. Em vez de guardar só para mim, compartilho tudo aqui com vocês.
-
-*O que você vai encontrar no grupo:*
-🏷️ Ofertas de casa, cozinha, decoração e organização
-🎟️ Cupons e promoções relâmpago
-🎄 Achadinhos de Natal e datas especiais
-
-*Combinados do grupo:*
-✅ Só eu envio mensagens, então não tem bagunça nem corrente
-✅ Ofertas selecionadas em 3 horários do dia, só as que valem a pena
-✅ Pode silenciar o grupo e olhar quando quiser
-✅ A compra é feita direto no Mercado Livre, com a garantia e a entrega deles
-
-🎄 *Especial de Natal:* até o dia 24 vou mandar decoração, presentes de casa (amigo secreto até R$ 30, R$ 50 e R$ 100) e tudo para a mesa da ceia. Nos últimos dias, só produtos que chegam a tempo!
-
-📸 Acompanhe a obra e os vídeos no Instagram:
-https://www.instagram.com/casa.emconta01/
-
-🛍️ Minha vitrine com todos os achadinhos:
-https://meli.la/2BbXAdh
-
-_Participo do Programa de Afiliados do Mercado Livre: quando você compra por um link meu, recebo uma pequena comissão, sem nenhum custo a mais para você. Isso me ajuda a terminar a casa 🏡_
-```
+Troque só a linha do Natal (🎄) pelo tema de janeiro, por exemplo: `🎆 Em janeiro: organização, volta às aulas e liquidações de começo de ano.`

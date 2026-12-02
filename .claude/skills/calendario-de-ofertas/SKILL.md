@@ -40,5 +40,4 @@ Um lote = 3 posts por dia. Prepare de 2 a 3 dias de uma vez para o dono só copi
 
 ## Mensagens fixadas por período
 
-- **Até 30/11:** versão da Black Friday em `divulgacao/grupo-boas-vindas.md`.
-- **De 01/12 a 25/12:** versão de Natal no mesmo arquivo. Editar e fixar de novo em 01/12.
+- **Desde 02/12:** o grupo não usa mais mensagem fixada; as boas-vindas ficam na descrição do grupo (`divulgacao/grupo-boas-vindas.md`).
