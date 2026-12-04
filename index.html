@@ -15,7 +15,10 @@
 <link rel="apple-touch-icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Marcellus&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- Fontes carregam sem travar a página; a Caveat (letra de mão) vem só com as letras usadas -->
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap&text=%20%21%2C%3FCNTabdeghijlmnopqrstuv%C3%A1%C3%A9%C3%B3" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap&text=%20%21%2C%3FCNTabdeghijlmnopqrstuv%C3%A1%C3%A9%C3%B3" rel="stylesheet"></noscript>
 <style>
   :root {
     --bg: #F9F4EF;
@@ -84,8 +87,8 @@
     background: #17130F; color: #F6EFE4; text-decoration: none; text-align: center;
     border: 1.5px solid #6B5530; box-shadow: var(--shadow);
   }
-  .bf[hidden] { display: none; }
-  body.tem-bf .logo { width: 76px; height: 76px; }
+  .bf[hidden], .bf-text[hidden] { display: none; }
+  body.tem-bf .logo { width: 60px; height: 60px; }
   body.tem-bf header { padding-top: 12px; }
   body.tem-bf .hero { padding-top: 8px; }
   .bf-kicker { display: inline-block; font: 800 12.5px/1 Nunito, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #17130F; background: #E3C77F; padding: 6px 10px; border-radius: 999px; }
@@ -111,9 +114,9 @@
   /* Abertura */
   .hero { padding: 14px 0 8px; }
   .hello { font-size: 24px; margin: 0 0 2px; transform: rotate(-2deg); display: inline-block; }
-  h1 { font-size: clamp(27px, 7.2vw, 34px); line-height: 1.16; margin: 0 0 10px; }
+  h1 { font-size: clamp(25px, 6.8vw, 32px); line-height: 1.16; margin: 0 0 8px; }
   h1 .mark { background: linear-gradient(transparent 62%, var(--gold-soft) 62%); padding: 0 2px; }
-  .hero p { margin: 0 0 16px; color: var(--muted); }
+  .hero p { margin: 0 0 14px; color: var(--muted); font-size: 16px; line-height: 1.5; }
   .hero p b { color: var(--ink); }
 
   /* Botão */
@@ -173,6 +176,8 @@
 
   /* Seções */
   section { padding: 30px 0 4px; }
+  section.exemplo { padding-top: 22px; }
+  .exemplo h2 { font-size: 22px; }
   h2 { font-size: 25px; line-height: 1.25; margin: 0 0 14px; }
   .divider { display: flex; align-items: center; gap: 10px; color: var(--gold); margin: 30px 0 0; }
   .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--gold-line); }
@@ -309,8 +314,8 @@
 
   <main>
     <div class="hero">
-      <h1>Estou mobiliando minha casa nova com <span class="mark">achadinhos do Mercado&nbsp;Livre</span></h1>
-      <p>A obra ainda está no tijolo 😅, mas a lista de compras já está enorme. Eu garimpo ofertas todo dia, com muito carinho, e <b>mando tudo no meu grupo do WhatsApp</b>.</p>
+      <h1>Achadinhos de casa e de Natal do Mercado Livre, <span class="mark">com preço e link</span>, no seu WhatsApp</h1>
+      <p>Estou mobiliando minha casa nova (ainda no tijolo 😅) e mando os melhores achados no meu grupo. <b>Grátis, 2 pacotes por dia e só eu posto.</b></p>
       <a class="btn js-whatsapp" href="#" target="_blank" rel="noopener" data-cta="hero">
         <svg aria-hidden="true"><use href="#wa"/></svg>
         Quero entrar no grupo
@@ -321,6 +326,27 @@
       </p>
       <p class="hint">📲 Vai abrir o WhatsApp: é só tocar em <b>Entrar no grupo</b> ✅</p>
     </div>
+
+    <section class="exemplo" aria-labelledby="t-exemplo">
+      <h2 id="t-exemplo">Assim chegam as ofertas no grupo 👇</h2>
+      <div class="chat">
+        <div class="chat-head">
+          <img src="assets/favicon.png" alt="" width="36" height="36">
+          <div><b>Casa em Conta</b><small>só administradores enviam mensagens</small></div>
+        </div>
+        <div class="bubble">🍟 Air Fryer 4,5L Midea Widemax
+⭐ 5.0
+
+<s>R$ 289</s>
+💰 <b>R$ 179,91 no Pix</b> (37% OFF)
+💳 ou 6x de R$ 33,32 sem juros
+
+✅ Temperatura de 80 a 200 °C
+
+👉 <u>meli.la/…</u></div>
+      </div>
+      <p class="small">Trecho de uma oferta de verdade, postada no grupo em 30/11/2026. É o preço daquele dia: os preços mudam conforme o Mercado Livre.</p>
+    </section>
 
     <div class="album">
       <div class="photos">
@@ -359,26 +385,6 @@
       </div>
     </section>
 
-    <section aria-labelledby="t-exemplo">
-      <h2 id="t-exemplo">Assim chegam as ofertas</h2>
-      <div class="chat">
-        <div class="chat-head">
-          <img src="assets/favicon.png" alt="" width="36" height="36">
-          <div><b>Casa em Conta</b><small>só administradores enviam mensagens</small></div>
-        </div>
-        <div class="bubble">🍟 Air Fryer 4,5L Midea Widemax
-⭐ 5.0
-
-<s>R$ 289</s>
-💰 <b>R$ 179,91 no Pix</b> (37% OFF)
-💳 ou 6x de R$ 33,32 sem juros
-
-✅ Temperatura de 80 a 200 °C
-
-👉 <u>meli.la/…</u></div>
-      </div>
-      <p class="small">Trecho de uma oferta de verdade, postada no grupo em 30/11/2026. É o preço daquele dia: os preços mudam conforme o Mercado Livre.</p>
-    </section>
 
     <section>
       <div class="paper">
@@ -489,7 +495,7 @@
         bf.setAttribute("aria-label", "Ofertas de Natal no grupo do WhatsApp");
         document.getElementById("bf-kicker").textContent = "🎄 Natal no grupo";
         document.getElementById("bf-title").textContent = "Presentes e decoração até R$\u00a0100";
-        document.getElementById("bf-text").textContent = "Achadinhos de Natal todo dia, de manhã e à noite.";
+        document.getElementById("bf-text").hidden = true;
         document.getElementById("bf-clock").hidden = true;
         return;
       }
